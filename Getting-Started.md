@@ -29,7 +29,7 @@ There are two ways to use an ObjectListView in your project:
 
 If you are a visual person, the process I’m about to explain is this:
 
-![_images/ModelToScreenProcess.png](http://objectlistview.sourceforge.net/cs/_images/ModelToScreenProcess.png)
+[[images/ModelToScreenProcess.png]]
 
 You give the ObjectListView a list of model objects. It extracts aspects from those objects, converts those aspects to strings, and then builds the control with those strings.
 
@@ -43,7 +43,7 @@ Before you start trying to use an ObjectListView, you should understand that the
 
 An ObjectListView is used declaratively: you state what you want the ObjectListView to do (via its configuration), then you give it your collection of model objects, and the ObjectListView does the work of building the ListView for you.
 
-This is a different approach to using a ListView. You must get your mind around this, especially if you have done any ListView programming before (See [Unlearn you must](http://objectlistview.sourceforge.net/cs/gettingStarted.html#unlearn)).
+This is a different approach to using a ListView. You must get your mind around this, especially if you have done any ListView programming before (See [Unlearn you must]].
 
 The crucial part of using an ObjectListView is configuring it. Most of this configuration can be done within the IDE by setting properties on the ObjectListView itself or on the columns that are used within the list. Some configuration cannot be done through properties: these more complex configurations are done by installing delegates (more on this later).
 
@@ -59,7 +59,7 @@ What’s this “model” you keep talking about?
 
 Your model objects are the data used by your application. They are the part that stays the same when you decide make your desktop application available as a web app, or vice versa. The view is the part that presents your model objects to the user. The view changes completely when you move your application to the web.
 
-For more detailed discussion, see [here](http://www.artima.com/lejava/articles/stringtemplate.html) or any other of the thousand sites that discuss this.
+For more detailed discussion, see [here]] or any other of the thousand sites that discuss this.
 
 
 
@@ -106,7 +106,7 @@ class Song {
 }
 ```
 
-You can download all the projects and source used in this getting started section here: [getting-started.zip (250 KB)](http://sourceforge.net/projects/objectlistview/files/objectlistview/examples/getting-started.zip/download).
+You can download all the projects and source used in this getting started section here: [getting-started.zip (250 KB)]].
 
 ## This bit goes here, that bit goes there
 
@@ -149,7 +149,7 @@ this.olvSongs.SetObjects(listOfSongs);
 
 And we should get something like this:
 
-![_images/gettingstarted-example1.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example1.png)
+[[images/gettingstarted-example1.png]]
 
 ## What have we achieved?
 
@@ -239,7 +239,7 @@ Just a couple more things to configure. You need to make an ImageList, give it t
 
 Putting all these bits together, we now have something that looks like this:
 
-![_images/gettingstarted-example2.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example2.png)
+[[images/gettingstarted-example2.png]]
 
 Hey! That’s starting to not look too bad.
 
@@ -251,7 +251,7 @@ The last part of our getting started project will be to improve how the ObjectLi
 
 If you turn on the ShowGroups property on the ObjectListView, you will see that it automatically supports grouping. Normally, the first column groups rows that have the same initial letter. You can give other columns this same behaviour by setting the UseInitialLetterForGroup property to *true*.
 
-![_images/gettingstarted-example3.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example3.png)
+[[images/gettingstarted-example3.png]]
 
 - Quite a lot happens under the hood when grouping is enabled. When the ObjectListView is rebuilt:
 
@@ -265,7 +265,7 @@ The default way of calculating the group key works, but it can be improved. You 
 
 We need to improve the way the “Last Played” column is grouped. The default group key for this column is the value of the LastPlayed property for each Song. This is not very useful - every song ends up in its own group. (If you can explain why, well done! You’re right on the ball). Worse, when the key is converted to a label, only the date part is displayed, so it looks as if your control is broken.
 
-![_images/gettingstarted-example4.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example4.png)
+[[images/gettingstarted-example4.png]]
 
 We’ll change the “Last Played” column so that it groups songs by the month they were last played – all the songs last played in July should be in the same group. To do this, we install a GroupKeyGetter on the lastPlayedColumn:
 
@@ -286,7 +286,7 @@ this.lastPlayedColumn.GroupKeyToTitleConverter = delegate(object groupKey) {
 
 With these two simple delegates in place, now grouping by the “Last Played” column looks much better.
 
-![_images/gettingstarted-example5.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example5.png)
+[[images/gettingstarted-example5.png]]
 
 ### Why a two-step tango?
 
@@ -326,14 +326,14 @@ It’s a bit complicated to explain, but it’s quite easy to use.
 
 With the MakeGroupies() in place, grouping by our Rating column, now looks like this:
 
-![_images/gettingstarted-example6.png](http://objectlistview.sourceforge.net/cs/_images/gettingstarted-example6.png)
+[[images/gettingstarted-example6.png]]
 
 ## And they’re off and running
 
 Well done! You’ve made it to the end of the tutorial. You should by now have a reasonable grasp of some of the things an ObjectListView can do, and how to use it in your application.
 
-If you need further help, you can look at the [Cookbook](http://objectlistview.sourceforge.net/cs/recipes.html#cookbook-label) and the [Forum](https://sourceforge.net/forum/forum.php?forum_id=812922) for those questions that just don’t have answer anywhere else.
+If you need further help, you can look at the [Cookbook]] for those questions that just don’t have answer anywhere else.
 
 Don’t forget: Use The Source Luke! You have all the source code. If you can’t figure something out, read the code and see what is actually happening.
 
-[Welcome To The New World of Loving .NET’s ListView](http://objectlistview.sourceforge.net/cs/recipes.html)
+[Welcome To The New World of Loving .NET’s ListView]]
