@@ -307,7 +307,7 @@ This release focused on formatting – giving programmers more opportunity to pl
 
 Decorations allow you to put pretty images, text and effects over the top of your ObjectListView. Here the love heart and the “Missing!” are decorations.
 
-![_images/decorations-example.png](http://objectlistview.sourceforge.net/cs/_images/decorations-example.png)
+[[images/decorations-example.png]]
 
 See this recipe [20. How can I put an image (or some text) over the top of a row or cell?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-decorations) for more details.
 
@@ -315,7 +315,7 @@ See this recipe [20. How can I put an image (or some text) over the top of a row
 
 Groups have been overhauled for this release. Groups under XP remain unchanged, but under Vista and Windows 7, many more formatting options are now available.
 
-![_images/group-formatting.png](http://objectlistview.sourceforge.net/cs/_images/group-formatting.png)
+[[images/group-formatting.png]]
 
 See [27. How do I put an image next to a group heading?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-groupformatting) for how to make pretty groups like this.
 
@@ -323,7 +323,7 @@ See [27. How do I put an image next to a group heading?](http://objectlistview.s
 
 ObjectListViews can now have cells that are hyperlinks.
 
-![_images/hyperlinks.png](http://objectlistview.sourceforge.net/cs/_images/hyperlinks.png)
+[[images/hyperlinks.png]]
 
 See [26. How do I show a hyperlink in a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-hyperlink).
 
@@ -331,7 +331,7 @@ See [26. How do I show a hyperlink in a cell?](http://objectlistview.sourceforge
 
 The font and text color of the ObjectListView header can now be changed. You can also word wrap the header text.
 
-![_images/header-formatting.png](http://objectlistview.sourceforge.net/cs/_images/header-formatting.png)
+[[images/header-formatting.png]]
 
 See [25. How do I change the font or color of the column headers?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-headerformatting).
 
