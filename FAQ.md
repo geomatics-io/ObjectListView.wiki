@@ -2,21 +2,21 @@
 
 Some questions and issues surface regularly on the Forums or in emails. This section has a selection of the most common questions. Please read the questions before asking questions on the Forum. Several people have been known to have blood pressure problems.
 
-- [Can an ObjectListView have rows of different heights?](http://objectlistview.sourceforge.net/cs/faq.html#can-an-objectlistview-have-rows-of-different-heights)
-- [Can an ObjectListView fix columns or rows so they don’t scroll?](http://objectlistview.sourceforge.net/cs/faq.html#can-an-objectlistview-fix-columns-or-rows-so-they-don-t-scroll)
-- [How do I hide a column?](http://objectlistview.sourceforge.net/cs/faq.html#how-do-i-hide-a-column)
-- [How do I add or remove a column programmatically?](http://objectlistview.sourceforge.net/cs/faq.html#how-do-i-add-or-remove-a-column-programmatically)
-- [Why aren’t the checkboxes responding to clicks ?!](http://objectlistview.sourceforge.net/cs/faq.html#why-aren-t-the-checkboxes-responding-to-clicks)
-- [Can I use ObjectListView in a commercial application?](http://objectlistview.sourceforge.net/cs/faq.html#can-i-use-objectlistview-in-a-commercial-application)
-- [Why doesn’t the ObjectListView auto-update when I change my model objects?](http://objectlistview.sourceforge.net/cs/faq.html#why-doesn-t-the-objectlistview-auto-update-when-i-change-my-model-objects)
-- [Why does VS 2010 complain that BrightIdeasSoftware.ObjectListView can’t be found?](http://objectlistview.sourceforge.net/cs/faq.html#why-does-vs-2010-complain-that-brightideassoftware-objectlistview-can-t-be-found)
-- [Why doesn’t it do *some-feature-I-really-want*?](http://objectlistview.sourceforge.net/cs/faq.html#why-doesn-t-it-do-some-feature-i-really-want)
-- [Why is the text of the first column indented by about 20 pixels?](http://objectlistview.sourceforge.net/cs/faq.html#why-is-the-text-of-the-first-column-indented-by-about-20-pixels)
-- [I’ve compiled the project for the first time, but I don’t see the ObjectListView in the toolbox](http://objectlistview.sourceforge.net/cs/faq.html#i-ve-compiled-the-project-for-the-first-time-but-i-don-t-see-the-objectlistview-in-the-toolbox)
-- [Is ObjectListView thread-safe?](http://objectlistview.sourceforge.net/cs/faq.html#is-objectlistview-thread-safe)
-- [Does it work with Mono?](http://objectlistview.sourceforge.net/cs/faq.html#does-it-work-with-mono)
-- [Don’t you have some class diagrams for all this stuff?](http://objectlistview.sourceforge.net/cs/faq.html#don-t-you-have-some-class-diagrams-for-all-this-stuff)
-- [How can I add drag and drop to a TreeListView?](http://objectlistview.sourceforge.net/cs/faq.html#how-can-i-add-drag-and-drop-to-a-treelistview)
+- [Can an ObjectListView have rows of different heights?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#can-an-objectlistview-have-rows-of-different-heights)
+- [Can an ObjectListView fix columns or rows so they don’t scroll?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#can-an-objectlistview-fix-columns-or-rows-so-they-dont-scroll)
+- [How do I hide a column?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#how-do-i-hide-a-column)
+- [How do I add or remove a column programmatically?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#how-do-i-add-or-remove-a-column-programmatically)
+- [Why aren’t the checkboxes responding to clicks ?!](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#why-arent-the-checkboxes-responding-to-clicks-)
+- [Can I use ObjectListView in a commercial application?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#can-i-use-objectlistview-in-a-commercial-application)
+- [Why doesn’t the ObjectListView auto-update when I change my model objects?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#why-doesnt-the-objectlistview-auto-update-when-i-change-my-model-objects)
+- [Why does VS 2010 complain that BrightIdeasSoftware.ObjectListView can’t be found?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#why-does-vs-2010-complain-that-brightideassoftwareobjectlistview-cant-be-found)
+- [Why doesn’t it do *some-feature-I-really-want*?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#why-doesnt-it-do-some-feature-i-really-want)
+- [Why is the text of the first column indented by about 20 pixels?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#why-is-the-text-of-the-first-column-indented-by-about-20-pixels)
+- [I’ve compiled the project for the first time, but I don’t see the ObjectListView in the toolbox](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#ive-compiled-the-project-for-the-first-time-but-i-dont-see-the-objectlistview-in-the-toolbox)
+- [Is ObjectListView thread-safe?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#is-objectlistview-thread-safe)
+- [Does it work with Mono?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#does-it-work-with-mono)
+- [Don’t you have some class diagrams for all this stuff?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#dont-you-have-some-class-diagrams-for-all-this-stuff)
+- [How can I add drag and drop to a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/FAQ#how-can-i-add-drag-and-drop-to-a-treelistview)
 
 
 
