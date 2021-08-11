@@ -1,60 +1,60 @@
 # Learning to cook - (G)-rated techniques for loving the ListView
 
-- [1. What flavour of ObjectListView do I want to use?](http://objectlistview.sourceforge.net/cs/recipes.html#what-flavour-of-objectlistview-do-i-want-to-use)
-- [2. How do I let the user edit the values shown in the list?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-let-the-user-edit-the-values-shown-in-the-list)
-- [3. How can I do some fancy sorting?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-do-some-fancy-sorting)
-- [4. How can I draw the values in the cell’s myself?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-draw-the-values-in-the-cell-s-myself)
-- [5. How can I stop the user from making a column too narrow or too wide?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-stop-the-user-from-making-a-column-too-narrow-or-too-wide)
-- [6. How can I stop the user from resizing a column?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-stop-the-user-from-resizing-a-column)
-- [7. How can I make a column get bigger when the ObjectListView is made bigger?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-make-a-column-get-bigger-when-the-objectlistview-is-made-bigger)
-- [8. How can I change the colours of a row or just a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-change-the-colours-of-a-row-or-just-a-cell)
-- [9. How can I make my ObjectListView into a shiny report?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-make-my-objectlistview-into-a-shiny-report)
-- [10. How do I use checkboxes in my ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-use-checkboxes-in-my-objectlistview)
-- [11. How do change the information that’s displayed in Tile view?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-change-the-information-that-s-displayed-in-tile-view)
-- [12. How do I change the message that’s shown when the ObjectListView is empty?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-change-the-message-that-s-shown-when-the-objectlistview-is-empty)
-- [13. On the rows of my ObjectListView, I want to show images that come from a database. How do I do that?](http://objectlistview.sourceforge.net/cs/recipes.html#on-the-rows-of-my-objectlistview-i-want-to-show-images-that-come-from-a-database-how-do-i-do-that)
-- [14. Isn’t there are way to get rid of all the casts in the delegates?](http://objectlistview.sourceforge.net/cs/recipes.html#isn-t-there-are-way-to-get-rid-of-all-the-casts-in-the-delegates)
-- [15. How do I use a TreeListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-use-a-treelistview)
-- [16. When the user types, I want to be able to match values in a column other than the first one. How can I do that?](http://objectlistview.sourceforge.net/cs/recipes.html#when-the-user-types-i-want-to-be-able-to-match-values-in-a-column-other-than-the-first-one-how-can-i-do-that)
-- [17. How can I show more information in the tooltip when the mouse hovers over a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-show-more-information-in-the-tooltip-when-the-mouse-hovers-over-a-cell)
-- [18. How can I emphasise the row under the mouse?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-emphasise-the-row-under-the-mouse)
-- [19. How can I put an image (or some text) over the top of the ListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-an-image-or-some-text-over-the-top-of-the-listview)
-- [20. How can I put an image (or some text) over the top of a row or cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-an-image-or-some-text-over-the-top-of-a-row-or-cell)
-- [21. How can I use drag and drop in an ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-use-drag-and-drop-in-an-objectlistview)
-- [22. How do I make the sorted column have that slightly different colour?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-make-the-sorted-column-have-that-slightly-different-colour)
-- [23. How do I make a column that shows just an image?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-make-a-column-that-shows-just-an-image)
-- [24. How do I show a menu when the user right clicks on the ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-show-a-menu-when-the-user-right-clicks-on-the-objectlistview)
-- [25. How do I change the font or color of the column headers?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-change-the-font-or-color-of-the-column-headers)
-- [26. How do I show a hyperlink in a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-show-a-hyperlink-in-a-cell)
-- [27. How do I put an image next to a group heading?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-put-an-image-next-to-a-group-heading)
-- [28. How do I use that little clicky thing next to a group header?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-use-that-little-clicky-thing-next-to-a-group-header)
-- [29. Can I generate the whole ObjectListView directly from my model?](http://objectlistview.sourceforge.net/cs/recipes.html#can-i-generate-the-whole-objectlistview-directly-from-my-model)
-- [30. Can the ObjectListView use a selection scheme like Vista?](http://objectlistview.sourceforge.net/cs/recipes.html#can-the-objectlistview-use-a-selection-scheme-like-vista)
-- [31. Can I show groups on a virtual list?](http://objectlistview.sourceforge.net/cs/recipes.html#can-i-show-groups-on-a-virtual-list)
-- [32. Can I filter the contents of the ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#can-i-filter-the-contents-of-the-objectlistview)
-- [33. Is there an easy way to only show rows that contain some text?](http://objectlistview.sourceforge.net/cs/recipes.html#is-there-an-easy-way-to-only-show-rows-that-contain-some-text)
-- [34. How do I put something animated onto my ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-put-something-animated-onto-my-objectlistview)
-- [35. How can I save and restore the state of the ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-save-and-restore-the-state-of-the-objectlistview)
-- [36. How can I put an image in the column header?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-an-image-in-the-column-header)
-- [37. Can I make a header take up even less space? Can it be drawn vertical?](http://objectlistview.sourceforge.net/cs/recipes.html#can-i-make-a-header-take-up-even-less-space-can-it-be-drawn-vertical)
-- [38. I want to make the cell being edited more obvious](http://objectlistview.sourceforge.net/cs/recipes.html#i-want-to-make-the-cell-being-edited-more-obvious)
-- [39. How can I change the ordering of groups or rows within a group?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-change-the-ordering-of-groups-or-rows-within-a-group)
-- [40. How do I change what happens the user presses Tab or Enter when editing a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-change-what-happens-the-user-presses-tab-or-enter-when-editing-a-cell)
-- [41. How do I change the way the “Filtering” menu works?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-change-the-way-the-filtering-menu-works)
-- [42. How can I change the way the user can choose the columns in an ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-change-the-way-the-user-can-choose-the-columns-in-an-objectlistview)
-- [43. How can I make checkboxes keep their values when filtering an ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-make-checkboxes-keep-their-values-when-filtering-an-objectlistview)
-- [44. How can I stop the user expanding/collapsing a group?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-stop-the-user-expanding-collapsing-a-group)
-- [45. How do I put a *real* background image onto an ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-put-a-real-background-image-onto-an-objectlistview)
-- [46. How do I bind a DataSet to an ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#how-do-i-bind-a-dataset-to-an-objectlistview)
-- [47. Why can’t I data-bind the TreeListView?](http://objectlistview.sourceforge.net/cs/recipes.html#why-can-t-i-data-bind-the-treelistview)
-- [48. Can a TreeListView calculate checkboxes based on subitems?](http://objectlistview.sourceforge.net/cs/recipes.html#can-a-treelistview-calculate-checkboxes-based-on-subitems)
-- [49. Can rows be disabled?](http://objectlistview.sourceforge.net/cs/recipes.html#can-rows-be-disabled)
-- [50. How can I put a checkbox in a column header?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-a-checkbox-in-a-column-header)
-- [51. Can I get rid of the RefreshObject() calls?](http://objectlistview.sourceforge.net/cs/recipes.html#can-i-get-rid-of-the-refreshobject-calls)
-- [52. How can I put a button into a cell?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-a-button-into-a-cell)
-- [53. How can I reduce the CPU usage on mouse move?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-reduce-the-cpu-usage-on-mouse-move)
-- [54. How can I put a description under something that looks like a title?](http://objectlistview.sourceforge.net/cs/recipes.html#how-can-i-put-a-description-under-something-that-looks-like-a-title)
-- [In Use](http://objectlistview.sourceforge.net/cs/recipes.html#in-use)
+- [1. What flavour of ObjectListView do I want to use?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#what-flavour-of-objectlistview-do-i-want-to-use)
+- [2. How do I let the user edit the values shown in the list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-let-the-user-edit-the-values-shown-in-the-list)
+- [3. How can I do some fancy sorting?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-do-some-fancy-sorting)
+- [4. How can I draw the values in the cell’s myself?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-draw-the-values-in-the-cell-s-myself)
+- [5. How can I stop the user from making a column too narrow or too wide?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-stop-the-user-from-making-a-column-too-narrow-or-too-wide)
+- [6. How can I stop the user from resizing a column?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-stop-the-user-from-resizing-a-column)
+- [7. How can I make a column get bigger when the ObjectListView is made bigger?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-make-a-column-get-bigger-when-the-objectlistview-is-made-bigger)
+- [8. How can I change the colours of a row or just a cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-change-the-colours-of-a-row-or-just-a-cell)
+- [9. How can I make my ObjectListView into a shiny report?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-make-my-objectlistview-into-a-shiny-report)
+- [10. How do I use checkboxes in my ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-use-checkboxes-in-my-objectlistview)
+- [11. How do change the information that’s displayed in Tile view?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-change-the-information-that-s-displayed-in-tile-view)
+- [12. How do I change the message that’s shown when the ObjectListView is empty?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-change-the-message-that-s-shown-when-the-objectlistview-is-empty)
+- [13. On the rows of my ObjectListView, I want to show images that come from a database. How do I do that?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#on-the-rows-of-my-objectlistview-i-want-to-show-images-that-come-from-a-database-how-do-i-do-that)
+- [14. Isn’t there are way to get rid of all the casts in the delegates?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#isn-t-there-are-way-to-get-rid-of-all-the-casts-in-the-delegates)
+- [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-use-a-treelistview)
+- [16. When the user types, I want to be able to match values in a column other than the first one. How can I do that?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#when-the-user-types-i-want-to-be-able-to-match-values-in-a-column-other-than-the-first-one-how-can-i-do-that)
+- [17. How can I show more information in the tooltip when the mouse hovers over a cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-show-more-information-in-the-tooltip-when-the-mouse-hovers-over-a-cell)
+- [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-emphasise-the-row-under-the-mouse)
+- [19. How can I put an image (or some text) over the top of the ListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-an-image-or-some-text-over-the-top-of-the-listview)
+- [20. How can I put an image (or some text) over the top of a row or cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-an-image-or-some-text-over-the-top-of-a-row-or-cell)
+- [21. How can I use drag and drop in an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-use-drag-and-drop-in-an-objectlistview)
+- [22. How do I make the sorted column have that slightly different colour?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-make-the-sorted-column-have-that-slightly-different-colour)
+- [23. How do I make a column that shows just an image?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-make-a-column-that-shows-just-an-image)
+- [24. How do I show a menu when the user right clicks on the ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-show-a-menu-when-the-user-right-clicks-on-the-objectlistview)
+- [25. How do I change the font or color of the column headers?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-change-the-font-or-color-of-the-column-headers)
+- [26. How do I show a hyperlink in a cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-show-a-hyperlink-in-a-cell)
+- [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-put-an-image-next-to-a-group-heading)
+- [28. How do I use that little clicky thing next to a group header?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-use-that-little-clicky-thing-next-to-a-group-header)
+- [29. Can I generate the whole ObjectListView directly from my model?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-i-generate-the-whole-objectlistview-directly-from-my-model)
+- [30. Can the ObjectListView use a selection scheme like Vista?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-the-objectlistview-use-a-selection-scheme-like-vista)
+- [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-i-show-groups-on-a-virtual-list)
+- [32. Can I filter the contents of the ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-i-filter-the-contents-of-the-objectlistview)
+- [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#is-there-an-easy-way-to-only-show-rows-that-contain-some-text)
+- [34. How do I put something animated onto my ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-put-something-animated-onto-my-objectlistview)
+- [35. How can I save and restore the state of the ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-save-and-restore-the-state-of-the-objectlistview)
+- [36. How can I put an image in the column header?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-an-image-in-the-column-header)
+- [37. Can I make a header take up even less space? Can it be drawn vertical?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-i-make-a-header-take-up-even-less-space-can-it-be-drawn-vertical)
+- [38. I want to make the cell being edited more obvious](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#i-want-to-make-the-cell-being-edited-more-obvious)
+- [39. How can I change the ordering of groups or rows within a group?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-change-the-ordering-of-groups-or-rows-within-a-group)
+- [40. How do I change what happens the user presses Tab or Enter when editing a cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-change-what-happens-the-user-presses-tab-or-enter-when-editing-a-cell)
+- [41. How do I change the way the “Filtering” menu works?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-change-the-way-the-filtering-menu-works)
+- [42. How can I change the way the user can choose the columns in an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-change-the-way-the-user-can-choose-the-columns-in-an-objectlistview)
+- [43. How can I make checkboxes keep their values when filtering an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-make-checkboxes-keep-their-values-when-filtering-an-objectlistview)
+- [44. How can I stop the user expanding/collapsing a group?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-stop-the-user-expanding-collapsing-a-group)
+- [45. How do I put a *real* background image onto an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-put-a-real-background-image-onto-an-objectlistview)
+- [46. How do I bind a DataSet to an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-do-i-bind-a-dataset-to-an-objectlistview)
+- [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#why-can-t-i-data-bind-the-treelistview)
+- [48. Can a TreeListView calculate checkboxes based on subitems?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-a-treelistview-calculate-checkboxes-based-on-subitems)
+- [49. Can rows be disabled?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-rows-be-disabled)
+- [50. How can I put a checkbox in a column header?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-a-checkbox-in-a-column-header)
+- [51. Can I get rid of the RefreshObject() calls?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#can-i-get-rid-of-the-refreshobject-calls)
+- [52. How can I put a button into a cell?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-a-button-into-a-cell)
+- [53. How can I reduce the CPU usage on mouse move?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-reduce-the-cpu-usage-on-mouse-move)
+- [54. How can I put a description under something that looks like a title?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#how-can-i-put-a-description-under-something-that-looks-like-a-title)
+- [In Use](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#in-use)
 
 
 
@@ -85,7 +85,7 @@ But it does so at a cost:
 - You have to implement the IVirtualListDataSource interface.
 - It cannot use *Tile* view.
 - It cannot display animated GIFs
-- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-virtualgroups))
+- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-virtualgroups))
 
 But for the cost of this “bitterness,” you really can do anything.
 
@@ -115,7 +115,7 @@ Did I mention the speed?
 
 If you have a tree structured data model, and you want to show common information about the branches and the leaves of the structure, a TreeListView is at your disposal.
 
-See [15. How do I use a TreeListView?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-treelistview) for more information.
+See [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-treelistview) for more information.
 
 
 
@@ -149,7 +149,7 @@ A FastDataListView virtualizes the *display* of the data set – it does not cha
 
 A DataTreeListView makes tree structured data available to the ultra-slothful. Simply tell the DataTreeListView which column holds the row id, and which holds the parent id, and the list will make a fully functional tree listview all by itself.
 
-See [47. Why can’t I data-bind the TreeListView?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-datatreelistview) for more information.
+See [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-datatreelistview) for more information.
 
 
 
@@ -817,7 +817,7 @@ if (e.ColumnIndex == 1 && e.SubItem.Text == "") {
 
 Note that when we put a border around the cell, the code added it to Decorations property. Doing this adds a second decoration to the same cell. If the code set the Decoration property, it would replace the text decoration that had just been given.
 
-Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-hottracking).
+Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-hottracking).
 
 Decorations can also be attached to the selected rows. Set SelectedRowDecoration property of the ObjectListView to a decoration, and that decoration will be draw over each selected row. This draws a translucent green border around each selected row:
 
@@ -960,7 +960,7 @@ These mechanisms are more useful than a GetGroupTitleImage delegate, since they 
 
 ## 28. How do I use that little clicky thing next to a group header?
 
-That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-groupformatting)).
+That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-groupformatting)).
 
 [[images/group-formatting.png]]
 
@@ -1130,7 +1130,7 @@ This needs a [whole page to itself](http://objectlistview.sourceforge.net/cs/fil
 
 In brief, you must set UseFiltering to *true*, and then set either the ModelFilter property or the ListFilter property to an appropriate filter.
 
-ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-text-filtering)). The base ModelFilter class can be given a delegate and used directly:
+ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-text-filtering)). The base ModelFilter class can be given a delegate and used directly:
 
 ```
 this.olv1.ModelFilter = new ModelFilter(delegate(object x) {
@@ -1423,7 +1423,7 @@ Each flavour of control has a data bindable version:
 
 Each data bindable version has two additional properties: DataSource and DataMember. These let you control which data set is bound to the control. These operates as they would for .NET’s DataView.
 
-DataTreeListView requires some more configuration. [See the next recipe](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-datatreelistview).
+DataTreeListView requires some more configuration. [See the next recipe](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-datatreelistview).
 
 When setting DataSource, the provided value should implement either IList, IBindingList, or IListSource. Some common examples are the following types of objects:
 
