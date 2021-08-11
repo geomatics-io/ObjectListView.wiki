@@ -1,7 +1,7 @@
 # Learning to cook - (G)-rated techniques for loving the ListView
 
-- [1. What flavour of ObjectListView do I want to use?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#1-1-what-flavour-of-objectlistview-do-i-want-to-use)
-- [2. How do I let the user edit the values shown in the list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#2-2-how-do-i-let-the-user-edit-the-values-shown-in-the-list)
+- [1. What flavour of ObjectListView do I want to use?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#1-what-flavour-of-objectlistview-do-i-want-to-use)
+- [2. How do I let the user edit the values shown in the list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#2-how-do-i-let-the-user-edit-the-values-shown-in-the-list)
 - [3. How can I do some fancy sorting?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#3-how-can-i-do-some-fancy-sorting)
 - [4. How can I draw the values in the cell’s myself?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#4-how-can-i-draw-the-values-in-the-cell-s-myself)
 - [5. How can I stop the user from making a column too narrow or too wide?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#5-how-can-i-stop-the-user-from-making-a-column-too-narrow-or-too-wide)
