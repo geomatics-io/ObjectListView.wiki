@@ -66,7 +66,7 @@ If you add the new column directly to the Columns collection, it will vanish whe
 
 This normally happens when the programmer tries to modify a checkbox using .NET’s normal mechanisms. In order to support virtual lists, ObjectListView cannot use those mechanisms – you have to do things the ObjectListView way.
 
-See [10. How do I use checkboxes in my ObjectListView?](http://objectlistview.sourceforge.net/cs/recipes.html#recipe-checkbox), especially [Using checkboxes programmatically](http://objectlistview.sourceforge.net/cs/recipes.html#using-checkboxes-programmatically).
+See [10. How do I use checkboxes in my ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#10-how-do-i-use-checkboxes-in-my-objectlistview), especially [Using checkboxes programmatically](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#using-checkboxes-programmatically).
 
 ## Can I use ObjectListView in a commercial application?
 
@@ -146,11 +146,11 @@ Some people love class diagrams. Other regard them as just one more piece of out
 
 The basic classes are show here:
 
-![_images/ClassDiagram.png](http://objectlistview.sourceforge.net/cs/_images/ClassDiagram.png)
+[[images/ClassDiagram.png]]
 
 More details about the relationship between virtual listviews and their data sources can be seen in this diagram:
 
-![_images/ClassDiagram-VirtualList.png](http://objectlistview.sourceforge.net/cs/_images/ClassDiagram-VirtualList.png)
+[[images/ClassDiagram-VirtualList.png]]
 
 ## How can I add drag and drop to a TreeListView?
 
