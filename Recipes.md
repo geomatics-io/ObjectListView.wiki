@@ -46,7 +46,7 @@
 - [44. How can I stop the user expanding/collapsing a group?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#44-how-can-i-stop-the-user-expanding-collapsing-a-group)
 - [45. How do I put a *real* background image onto an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#45-how-do-i-put-a-real-background-image-onto-an-objectlistview)
 - [46. How do I bind a DataSet to an ObjectListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#46-how-do-i-bind-a-dataset-to-an-objectlistview)
-- [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-why-can-t-i-data-bind-the-treelistview)
+- [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-why-cant-i-data-bind-the-treelistview)
 - [48. Can a TreeListView calculate checkboxes based on subitems?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#48-can-a-treelistview-calculate-checkboxes-based-on-subitems)
 - [49. Can rows be disabled?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#49-can-rows-be-disabled)
 - [50. How can I put a checkbox in a column header?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#50-how-can-i-put-a-checkbox-in-a-column-header)
@@ -83,7 +83,7 @@ But it does so at a cost:
 - You have to implement the IVirtualListDataSource interface.
 - It cannot use *Tile* view.
 - It cannot display animated GIFs
-- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#31-recipe-virtualgroups))
+- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#31-can-i-show-groups-on-a-virtual-list))
 
 But for the cost of this “bitterness,” you really can do anything.
 
@@ -113,7 +113,7 @@ Did I mention the speed?
 
 If you have a tree structured data model, and you want to show common information about the branches and the leaves of the structure, a TreeListView is at your disposal.
 
-See [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#15-recipe-treelistview) for more information.
+See [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#15-how-do-i-use-a-treelistview) for more information.
 
 
 
@@ -147,8 +147,7 @@ A FastDataListView virtualizes the *display* of the data set – it does not cha
 
 A DataTreeListView makes tree structured data available to the ultra-slothful. Simply tell the DataTreeListView which column holds the row id, and which holds the parent id, and the list will make a fully functional tree listview all by itself.
 
-See [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-recipe-datatreelistview) for more information.
-
+See [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-why-cant-i-data-bind-the-treelistview) for more information.
 
 
 ## 2. How do I let the user edit the values shown in the list?
