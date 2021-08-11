@@ -387,7 +387,7 @@ ObjectListView supports checkboxes on both virtual and non-virtual lists, but to
 
 ObjectListView will still trigger the normal ItemCheck and ItemChecked events know when a check box has changed value.
 
-You can still read the Checked property of a ListViewItem to know if that item is checked – but remember that ListViewItems are evil and indicate [a lapse into the Dark Side](http://objectlistview.sourceforge.net/cs/gettingStarted.html#listviewitems-are-evil).
+You can still read the Checked property of a ListViewItem to know if that item is checked – but remember that ListViewItems are evil and indicate [a lapse into the Dark Side](https://github.com/geomatics-io/ObjectListView/wiki/Getting-Started#unlearn-you-must).
 
 To modify the Checked property programmatically, it’s best to use the above listed operations to get and set whether or not an object is checked.
 
@@ -814,7 +814,7 @@ if (e.ColumnIndex == 1 && e.SubItem.Text == "") {
 
 Note that when we put a border around the cell, the code added it to Decorations property. Doing this adds a second decoration to the same cell. If the code set the Decoration property, it would replace the text decoration that had just been given.
 
-Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#18-recipe-hottracking).
+Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#18-how-can-i-emphasise-the-row-under-the-mouse).
 
 Decorations can also be attached to the selected rows. Set SelectedRowDecoration property of the ObjectListView to a decoration, and that decoration will be draw over each selected row. This draws a translucent green border around each selected row:
 
@@ -957,7 +957,7 @@ These mechanisms are more useful than a GetGroupTitleImage delegate, since they 
 
 ## 28. How do I use that little clicky thing next to a group header?
 
-That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#27-recipe-groupformatting)).
+That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#27-how-do-i-put-an-image-next-to-a-group-heading)).
 
 [[images/group-formatting.png]]
 
@@ -1127,7 +1127,7 @@ This needs a [whole page to itself](http://objectlistview.sourceforge.net/cs/fil
 
 In brief, you must set UseFiltering to *true*, and then set either the ModelFilter property or the ListFilter property to an appropriate filter.
 
-ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#33-recipe-text-filtering)). The base ModelFilter class can be given a delegate and used directly:
+ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#33-is-there-an-easy-way-to-only-show-rows-that-contain-some-text)). The base ModelFilter class can be given a delegate and used directly:
 
 ```
 this.olv1.ModelFilter = new ModelFilter(delegate(object x) {
@@ -1420,7 +1420,7 @@ Each flavour of control has a data bindable version:
 
 Each data bindable version has two additional properties: DataSource and DataMember. These let you control which data set is bound to the control. These operates as they would for .NET’s DataView.
 
-DataTreeListView requires some more configuration. [See the next recipe](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-datatreelistview).
+DataTreeListView requires some more configuration. [See the next recipe](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-why-cant-i-data-bind-the-treelistview).
 
 When setting DataSource, the provided value should implement either IList, IBindingList, or IListSource. Some common examples are the following types of objects:
 
