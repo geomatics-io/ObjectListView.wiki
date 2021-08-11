@@ -83,7 +83,7 @@ But it does so at a cost:
 - You have to implement the IVirtualListDataSource interface.
 - It cannot use *Tile* view.
 - It cannot display animated GIFs
-- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-virtualgroups))
+- It cannot show groups (but if you are running on Vista and don’t mind doing some work, see [31. Can I show groups on a virtual list?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#31-recipe-virtualgroups))
 
 But for the cost of this “bitterness,” you really can do anything.
 
@@ -113,7 +113,7 @@ Did I mention the speed?
 
 If you have a tree structured data model, and you want to show common information about the branches and the leaves of the structure, a TreeListView is at your disposal.
 
-See [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-treelistview) for more information.
+See [15. How do I use a TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#15-recipe-treelistview) for more information.
 
 
 
@@ -147,7 +147,7 @@ A FastDataListView virtualizes the *display* of the data set – it does not cha
 
 A DataTreeListView makes tree structured data available to the ultra-slothful. Simply tell the DataTreeListView which column holds the row id, and which holds the parent id, and the list will make a fully functional tree listview all by itself.
 
-See [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-datatreelistview) for more information.
+See [47. Why can’t I data-bind the TreeListView?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#47-recipe-datatreelistview) for more information.
 
 
 
@@ -815,7 +815,7 @@ if (e.ColumnIndex == 1 && e.SubItem.Text == "") {
 
 Note that when we put a border around the cell, the code added it to Decorations property. Doing this adds a second decoration to the same cell. If the code set the Decoration property, it would replace the text decoration that had just been given.
 
-Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-hottracking).
+Decorations can also be attached to the hot item. Set the Decoration property of the HotItemStyle to something that will be drawn over the hot row/cell. See [18. How can I emphasise the row under the mouse?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#18-recipe-hottracking).
 
 Decorations can also be attached to the selected rows. Set SelectedRowDecoration property of the ObjectListView to a decoration, and that decoration will be draw over each selected row. This draws a translucent green border around each selected row:
 
@@ -958,7 +958,7 @@ These mechanisms are more useful than a GetGroupTitleImage delegate, since they 
 
 ## 28. How do I use that little clicky thing next to a group header?
 
-That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-groupformatting)).
+That “little clicky thing” is called the group task. You set it through the GroupTask property during the AboutToCreateGroups event or GroupFormatter delegate (see [27. How do I put an image next to a group heading?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#27-recipe-groupformatting)).
 
 [[images/group-formatting.png]]
 
@@ -1128,7 +1128,7 @@ This needs a [whole page to itself](http://objectlistview.sourceforge.net/cs/fil
 
 In brief, you must set UseFiltering to *true*, and then set either the ModelFilter property or the ListFilter property to an appropriate filter.
 
-ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#recipe-text-filtering)). The base ModelFilter class can be given a delegate and used directly:
+ObjectListView provides a number of pre-built filter, including a text based filter (see [33. Is there an easy way to only show rows that contain some text?](https://github.com/geomatics-io/ObjectListView/wiki/Recipes#33-recipe-text-filtering)). The base ModelFilter class can be given a delegate and used directly:
 
 ```
 this.olv1.ModelFilter = new ModelFilter(delegate(object x) {
