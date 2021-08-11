@@ -2,16 +2,16 @@
 
 These are examples of what can be done with an ObjectListView.
 
-| [Rearrangeable TreeListView](http://objectlistview.sourceforge.net/cs/samples.html#rearrangeable-treelistview)Shows how to drag and drop branches on a TreeListView. | [[images/dragdrop-tlv-small.png]] |
+| [Rearrangeable TreeListView](https://github.com/geomatics-io/ObjectListView/wiki/Samples#rearrangeable-treelistview)<br />Shows how to drag and drop branches on a TreeListView. | [[images/dragdrop-tlv-small.png]] |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [Foobar Lookalike](http://objectlistview.sourceforge.net/cs/samples.html#foobar-lookalike)Shows how to creatively use decorations, and hot item styles. | [[images/foobar-lookalike-small.png]] |
-| [Task List](http://objectlistview.sourceforge.net/cs/samples.html#task-list)Shows a more sophisticated renderer as well as demonstrating how to combine a decoration with a renderer. | [[images/task-list-small.png]] |
+| [Foobar Lookalike](https://github.com/geomatics-io/ObjectListView/wiki/Samples#foobar-lookalike)<br />Shows how to creatively use decorations, and hot item styles. | [[images/foobar-lookalike-small.png]] |
+| [Task List](https://github.com/geomatics-io/ObjectListView/wiki/Samples#task-list)<br />Shows a more sophisticated renderer as well as demonstrating how to combine a decoration with a renderer. | [[images/task-list-small.png]] |
 
 ## Rearrangeable TreeListView
 
 TreeListViews are cool, but it seems that they are tricky. One task that seems to cause problems for some people is how to make the tree rearrangeable – that is, how can I let the users drag the branches around.
 
-[This sample](http://sourceforge.net/projects/objectlistview/files/objectlistview/TreeListViewDragDrop.7z) shows how to do exactly that, and [this blog](http://objectlistview.sourceforge.net/cs/blog4.html#blog-rearrangingtreelistview) describes the whole process.
+[This sample](https://raw.githubusercontent.com/wiki/geomatics-io/ObjectListView/examples/TreeListViewDragDrop.7z) shows how to do exactly that, and [this blog](http://objectlistview.sourceforge.net/cs/blog4.html#blog-rearrangingtreelistview) describes the whole process.
 
 [[images/dragdrop-tlv.png]]
 
@@ -29,7 +29,7 @@ The clever bit is getting the album artwork into the control. This is done throu
 
 To get around this problem, we install proxy decorations on cell 0 of all the other rows in the album. These proxies simply make the artwork decoration draw itself. In this way, the artwork is redrawn even when cell 0 of the first row is not visible.
 
-[Download from here](http://sourceforge.net/projects/objectlistview/files/objectlistview/FoobarLookalike.7z)
+[Download from here](https://raw.githubusercontent.com/wiki/geomatics-io/ObjectListView/examples/FoobarLookalike.7z)
 
 ## Task List
 
@@ -41,4 +41,4 @@ This sample shows a custom Decoration that draws an icon, title and multiline de
 
 ObjectListView comes with DescribedTaskRenderer which is a Renderer that does the same task.
 
-[Download sample project from here](http://sourceforge.net/projects/objectlistview/files/objectlistview/VistaSelection.7z)
+[Download sample project from here](https://raw.githubusercontent.com/wiki/geomatics-io/ObjectListView/examples/VistaSelection.7z)
