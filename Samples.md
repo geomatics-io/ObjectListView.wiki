@@ -3,7 +3,7 @@
 These are examples of what can be done with an ObjectListView.
 
 | [Rearrangeable TreeListView](https://github.com/geomatics-io/ObjectListView/wiki/Samples#rearrangeable-treelistview)<br />Shows how to drag and drop branches on a TreeListView. | [[images/dragdrop-tlv-small.png]] |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| :----------------------------------------------------------- | ------------------------------------------------------------ |
 | [Foobar Lookalike](https://github.com/geomatics-io/ObjectListView/wiki/Samples#foobar-lookalike)<br />Shows how to creatively use decorations, and hot item styles. | [[images/foobar-lookalike-small.png]] |
 | [Task List](https://github.com/geomatics-io/ObjectListView/wiki/Samples#task-list)<br />Shows a more sophisticated renderer as well as demonstrating how to combine a decoration with a renderer. | [[images/task-list-small.png]] |
 
